@@ -1,0 +1,44 @@
+.navigation {
+	background-color: #A22AB5;
+	paddding: 10px 20px;
+	margin-bottom: 20px;
+	border-radius: 10px;
+	box-shadow: 0 5px 8px rgba(0, 0, 0, 0.9);
+	display: inline-flex;
+	gap: 2px;
+	align-items: center;
+	opacity: .85;
+}
+.navigation a {
+	color: yellow;
+	text-decoration: none;
+	font-weight: bold;
+	padding: 10px 20px;
+	transition: background-color 1.0s;
+	border-radius: 10px;
+	font-family: math;
+	
+}
+.navigation a:hover {
+	background-color: #720D6B;
+}
+.photoyenn {
+  margin: 10px auto;
+  border-radius: 100px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.8);
+}
+.contact {
+font-family: math;
+color: green;
+}
+#zagolowok {
+	color: black;
+	font-family: monospace;
+	background-color: #9c8db8;
+	border-radius: 10px;
+	display: block;
+	margin-bottom: 10px auto;
+	padding: 1px 10px;
+	text-align: center;
+	box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
